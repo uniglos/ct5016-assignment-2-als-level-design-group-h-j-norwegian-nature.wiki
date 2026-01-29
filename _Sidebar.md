@@ -1,3 +1,4 @@
+# Norwegian Nature
 * **[Home](https://github.com/uniglos/ct5016-assignment-2-als-level-design-group-h-j-norwegian-nature/wiki)**
 
 # Planning

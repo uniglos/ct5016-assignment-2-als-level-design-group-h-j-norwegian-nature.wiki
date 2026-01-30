@@ -16,3 +16,5 @@ The cutscenes are only ever at the start and end of the mission as to not break 
 Of notable audio elements there are a few such as a shill sound that plays that indicates the player needs to dodge out of the way, a sharp sound that plays when the player can perform a parry or a alarm sound that plays when a particularly dangerous enemy has spawned. Longer audio elements such as communications from your commander help guide the player to the objective while also providing story progression amid the chaos.
 
 Although Space Marine 2 doesn’t match our aesthetic its linear but interesting maps and simple puzzles that don’t take away from the fun combat serve as great inspiration for our own level.
+
+<img src="https://github.com/user-attachments/assets/1604a572-cf36-4b5e-b5e6-730925407d9b" width="1000">

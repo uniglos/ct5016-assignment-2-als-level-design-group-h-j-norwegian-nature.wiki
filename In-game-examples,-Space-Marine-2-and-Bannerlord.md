@@ -18,3 +18,11 @@ Of notable audio elements there are a few such as a shill sound that plays that 
 Although Space Marine 2 doesn’t match our aesthetic its linear but interesting maps and simple puzzles that don’t take away from the fun combat serve as great inspiration for our own level.
 
 <img src="https://github.com/user-attachments/assets/1604a572-cf36-4b5e-b5e6-730925407d9b" width="1000">
+
+Mount & Blade II: Bannerlord released in 2022 is a 3rd person open world medieval strategy game. Although its not a typical third person action-adventure game like tomb raider its castles, towns, and cities function as perfect time accurate inspiration for our own level. The towns are linear but filled with interesting environmental clutter that turn a boring street to a lived in space inhabited by the hundreds of people that trade craft and bleed in its streets.
+
+In Bannerlord the objective is to rebuild an ancient banner and stake your claim to the realms allying with powerful figures on your way to the top. On the way you will have to fight through towns and lay siege to castles to claim more territory while also defending your own settlements. During an attack you can man trebuchets or catapults to wreak havoc on the opposing force, alternatively when defending you can throw boulders at attackers and push down ladders to hamper the offensive.
+
+An interesting audio element is the hit sound. Theres a prominent sound when you hit a shield like a soft thud, a more dramatic distinctive thud when you hit the body and a crunch when you hit a headshot with a ranged weapon.
+
+The puzzles in mount and blade are less straight forward as they take form is properly positioning your army to turn an utter defeat into a pyrrhic victory.

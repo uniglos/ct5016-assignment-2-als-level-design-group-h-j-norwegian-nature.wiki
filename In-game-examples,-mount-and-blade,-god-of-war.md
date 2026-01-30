@@ -1,1 +1,12 @@
 <img src="https://github.com/user-attachments/assets/8534e0c5-49b3-4496-b0a0-311811ed43a4" width="1000">
+
+<img src="https://github.com/user-attachments/assets/86420806-b31d-4a79-8b16-a98e5601febd" width="1000">
+
+
+Space Marine 2 a third person shooter released in 2024 is a shining example of how melee combat can flourish when developed properly. Taking place in the universe of Warhammer 40k you step into the boots of Titas a once venerated captain of the ultramarine second company on his path towards redemption by burning the heretic, killing the mutant, and purging the unclean.
+The game also features heavily replayable co-op missions two of them being Inferno and reliquary which I will be using as examples further on. Each mission is broken up into areas that players progress through by opening a blast door, lifting a heavy object out of the path, or smashing a rock with a kick. Objectives are simple with mission titles rarely needing more than a few words to explain boiling down to progress through the area killing anything in your path. 
+In the mission inferno the players are tasked with defending a set of four generators as a warhead is lowered into a pit, during the defence waves of enemies attack the generator and the crane can even get jammed needing to be reset by a lever this doesn’t happen every time however, sometimes only 2 generators get attacked or if you’re super its all for and the crane breaks. 
+In the mission reliquary the final boss is a huge heldrake that is defeated by the player in a destiny 2 style raid mechanic. The player is tasked with pressing the right symbols around the area to unleash a hail of laser fire upon the heldrake breaking its defences and allowing for a damage phase.
+The cutscenes are only ever at the start and end of the mission as to not break up the flow of the game and keep the player progressing and interested whether it is their first or fifth playthrough.
+Of notable audio elements there are a few such as a shill sound that plays that indicates the player needs to dodge out of the way, a sharp sound that plays when the player can perform a parry or a alarm sound that plays when a particularly dangerous enemy has spawned. Longer audio elements such as communications from your commander help guide the player to the objective while also providing story progression amid the chaos.
+Although Space Marine 2 doesn’t match our aesthetic its linear but interesting maps and simple puzzles that don’t take away from the fun combat serve as great inspiration for our own level.

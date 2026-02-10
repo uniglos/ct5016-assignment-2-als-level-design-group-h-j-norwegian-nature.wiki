@@ -1,1 +1,1 @@
--
+Mount & Blade II: Bannerlord on steam (2022) Steam. Available at: https://store.steampowered.com/app/261550/Mount__Blade_II_Bannerlord/ (Accessed: 10 February 2026). 

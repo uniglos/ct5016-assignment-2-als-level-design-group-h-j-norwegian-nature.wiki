@@ -14,6 +14,7 @@ I think the environmental story telling is something we can try and incorporate 
 
 I also think stealth mechanics like the ones in this game are something we should investigate implementing in our game to help provide a unique challenge to the player that’s different from regular combat encounters.
 
+<img width="940" height="185" alt="ShadowTombRaiderBanner" src="https://github.com/user-attachments/assets/9d95613f-081d-47e2-864b-2627ce182c3d" />
 
 
 Shadow of The Tomb Raider is a single player third-person action-adventure game where the player takes control of Lara Croft an adventurer searching for an artifact while trying to stop an evil organization getting their hands on it. Most of the time with this game the player will be exploring a semi open world jungle with secrets and bonus content to complete.

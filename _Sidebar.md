@@ -20,7 +20,7 @@
 * [Post-Playtest One Town](https://github.com/uniglos/ct5016-assignment-2-als-level-design-group-h-j-norwegian-nature/wiki/Post‐Playtest-One-Town)
 
 # Playtest 2
-* [Pre-Playtest Two Castle]
+* [Pre-Playtest Two Castle](https://github.com/uniglos/ct5016-assignment-2-als-level-design-group-h-j-norwegian-nature/wiki/Pre‐Playtest-Two-Castle)
 
 * [Pre-Playtest Two Town]
 

@@ -31,7 +31,7 @@
 #Summary
 * [Castle Summary](https://github.com/uniglos/ct5016-assignment-2-als-level-design-group-h-j-norwegian-nature/wiki/Castle-Summary)
 
-* [Town Summary]
+* [Town Summary](https://github.com/uniglos/ct5016-assignment-2-als-level-design-group-h-j-norwegian-nature/wiki/Town-Summary)
 
 # Extra
 * [Appendix.](https://github.com/uniglos/ct5016-assignment-2-als-level-design-group-h-j-norwegian-nature/wiki/Appendix)

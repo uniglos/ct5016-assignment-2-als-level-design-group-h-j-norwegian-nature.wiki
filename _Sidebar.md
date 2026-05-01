@@ -11,7 +11,7 @@
 * [Town Concept](https://github.com/uniglos/ct5016-assignment-2-als-level-design-group-h-j-norwegian-nature/wiki/Town-Concept)
 
 # Playtest 1
-* [Pre-Playtest Castle](https://github.com/uniglos/ct5016-assignment-2-als-level-design-group-h-j-norwegian-nature/wiki/Pre‐Playtest-Castle)
+* [Pre-Playtest Castle](https://github.com/uniglos/ct5016-assignment-2-als-level-design-group-h-j-norwegian-nature/wiki/Pre‐Playtest-One-Castle)
 
 * [Pre-Playtest Town](https://github.com/uniglos/ct5016-assignment-2-als-level-design-group-h-j-norwegian-nature/wiki/Pre‐Playtest-Town)
 

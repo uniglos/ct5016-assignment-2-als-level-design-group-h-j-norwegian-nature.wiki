@@ -29,7 +29,7 @@
 * [Post-Playtest Two Town](https://github.com/uniglos/ct5016-assignment-2-als-level-design-group-h-j-norwegian-nature/wiki/Post‐Playtest-Two-Town)
 
 #Summary
-* [Castle Summary]
+* [Castle Summary](https://github.com/uniglos/ct5016-assignment-2-als-level-design-group-h-j-norwegian-nature/wiki/Castle-Summary)
 
 * [Town Summary]
 

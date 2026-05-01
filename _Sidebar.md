@@ -8,5 +8,7 @@
 
 * [Castle Concept](https://github.com/uniglos/ct5016-assignment-2-als-level-design-group-h-j-norwegian-nature/wiki/Castle-Concept)
 
+* [Town Concept](https://github.com/uniglos/ct5016-assignment-2-als-level-design-group-h-j-norwegian-nature/wiki/Town-Concept)
+
 # Extra
 * [Appendix.](https://github.com/uniglos/ct5016-assignment-2-als-level-design-group-h-j-norwegian-nature/wiki/Appendix)

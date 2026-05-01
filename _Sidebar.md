@@ -13,7 +13,7 @@
 # Playtest 1
 * [Pre-Playtest Castle](https://github.com/uniglos/ct5016-assignment-2-als-level-design-group-h-j-norwegian-nature/wiki/Pre‐Playtest-Castle)
 
-* [Pre-Playtest Town]
+* [Pre-Playtest Town](https://github.com/uniglos/ct5016-assignment-2-als-level-design-group-h-j-norwegian-nature/wiki/Pre‐Playtest-Town)
 
 # Extra
 * [Appendix.](https://github.com/uniglos/ct5016-assignment-2-als-level-design-group-h-j-norwegian-nature/wiki/Appendix)

@@ -6,7 +6,7 @@
 
 * [Real world & Illustrated Examples.](https://github.com/uniglos/ct5016-assignment-2-als-level-design-group-h-j-norwegian-nature/wiki/Real-world-&-Illustrated-Refrences)
 
-* [Castle Concept] https://github.com/uniglos/ct5016-assignment-2-als-level-design-group-h-j-norwegian-nature/wiki/Castle-Concept
+* [Castle Concept] (https://github.com/uniglos/ct5016-assignment-2-als-level-design-group-h-j-norwegian-nature/wiki/Castle-Concept)
 
 # Extra
 * [Appendix.](https://github.com/uniglos/ct5016-assignment-2-als-level-design-group-h-j-norwegian-nature/wiki/Appendix)

@@ -1,5 +1,6 @@
 <img width="1510" alt="image" src="https://github.com/user-attachments/assets/7099d850-5d92-4b3a-8fb9-327bf72dcad2" />
 
+<img width="940" height="185" alt="ArkhamAsylumBanner" src="https://github.com/user-attachments/assets/78e1f27a-df26-4ae1-84ab-136ed640e8a6" />
 
 Batman Arkham Asylum is a single player third-person action-adventure game where the player takes control of Batman as they attempt to stop the Joker’s latest plans to destroy Gotham. The game is set on Arkham Island with most of the player’s time being spent inside the tight enclosed areas of the Asylums Interiors.
 

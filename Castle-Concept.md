@@ -4,9 +4,9 @@ The node map was made with a web tool called Inkarnate as its style already fit 
 
 Some of the most highly rated 3rd person action adventure games allow the player to take multiple routes to their goal, that's why the castle has been designed as a sprawling building that has more or less optimal paths that the player has to take in mind when approaching it.
 
-On the left is a long route but a barracks with plentiful ammo, the middle route is the most direct however you have to pass through the gran hall which houses a lot of enemies. The right path is the quickest but the most open needing precise movement and knowledge of guards patrol paths.
+On the left is a long route but a barracks with plentiful ammo, the middle route is the most direct however you have to pass through the gran hall which houses a lot of enemies. The right path is the quickest but the most open needing precise movement and knowledge of guards patrol paths. Each route plays into a different playstyle too the left rewarding the exploration, the middle for people who like shooting, the right for people who like stealth.
 
-of the ways to get into the castle there are three.
+Of the ways to get into the castle there are three.
 1. The well 
 2. The front gate
 3. Over the wall

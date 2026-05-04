@@ -33,7 +33,7 @@
 
 # Summary
 
-* [Pre-Final Castle Update]
+* [Pre-Final Castle Update](https://github.com/uniglos/ct5016-assignment-2-als-level-design-group-h-j-norwegian-nature/wiki/Pre‐Final-Castle-Update)
 
 * [Pre-Final Town Update]
 

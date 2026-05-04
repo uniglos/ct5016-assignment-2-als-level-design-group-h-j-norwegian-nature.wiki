@@ -7,3 +7,5 @@ Originally to fix this the level was going to be made a bit simpler however upon
 
 <img src="https://github.com/user-attachments/assets/438ebc0d-5eb4-4eb3-8a3a-b24c32acd6ba" width=800 />
 not only will the lighting pass, windows and carpets help with navigation it will also add some colour to the bland looking castle walls and interior.
+
+Going forward to increase player enjoyment a door and key puzzle will be implemented to gain access through the main gate.

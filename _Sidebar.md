@@ -35,7 +35,7 @@
 
 * [Pre-Final Castle Update](https://github.com/uniglos/ct5016-assignment-2-als-level-design-group-h-j-norwegian-nature/wiki/Pre‐Final-Castle-Update)
 
-* [Pre-Final Town Update]
+* [Pre-Final Town Update](https://github.com/uniglos/ct5016-assignment-2-als-level-design-group-h-j-norwegian-nature/wiki/Pre‐Final-Town-Update)
 
 * [Castle Summary](https://github.com/uniglos/ct5016-assignment-2-als-level-design-group-h-j-norwegian-nature/wiki/Castle-Summary)
 

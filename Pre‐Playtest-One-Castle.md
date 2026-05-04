@@ -4,3 +4,5 @@
 <img src="https://github.com/user-attachments/assets/00010c57-a7af-4582-8840-718a8f9050ec" width="1000">
 <img src="https://github.com/user-attachments/assets/337ec79f-3c00-483c-a115-cdb49a05a29f" width="1000">
 <img src="https://github.com/user-attachments/assets/42b3aafc-af1d-4225-9af4-15e480b5927a" width="1000">
+
+Above is a broken down layout of the castle interior, right now there isn't a win condition however play testers have been told the top of the far tower is the goal. the blockout has been partially complete with the only part left to do being the interior walls and windows. the level has been designed so that all three paths converge in the top of the main building for a small boss fight before the player climbs onto the roof and uses the chimney to jump into the tower.

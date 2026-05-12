@@ -12,9 +12,10 @@ for both levels a majority of players said they either couldn't find ammo across
 
 Participants for the most part said that they found the puzzle in the first level either "Neutral" or "somewhat easy" this fits with the intention of the puzzle being a simple puzzle as a way to break up the constant combat between each level so this dosen't need to much adjustment going forward.
 
-<img width="909" alt="image" src="https://github.com/user-attachments/assets/3774dbea-0b1b-4c96-bdf2-72f86ac51c33" />
+<img width="916" height="310" alt="image" src="https://github.com/user-attachments/assets/65b60f26-0d2e-4f9d-a7e3-7d3a1a934284" />
 
 Players said overwhemigly that the amount of guards in level 1 was perfect and needed no change.
 
+<img width="909" alt="image" src="https://github.com/user-attachments/assets/3774dbea-0b1b-4c96-bdf2-72f86ac51c33" />
 <img width="914" alt="image" src="https://github.com/user-attachments/assets/d94da531-8411-48de-9ce2-f6a5196ee44b" />
 <img width="915" alt="image" src="https://github.com/user-attachments/assets/d027f336-5952-4de2-ac60-f94556732bd1" />

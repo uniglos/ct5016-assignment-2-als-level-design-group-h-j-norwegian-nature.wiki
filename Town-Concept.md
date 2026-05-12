@@ -9,3 +9,5 @@ After the creation of the inital node map where the flow of the level and rough 
 More specific enviroment detials were added to this version of the level drawing such as the players starting point being a doc as well the location of houses, this was done to again aid in the white boxing process in engine.
 
 The level is designed to guide the player naturally to there objective such as obsitcals being angeled to guide the player a specific way when navigating the level and key objectives being within the player's sight line from the momment they spawn.
+
+The level has been designed with a fairly linear stucture while also making sure the player feels like they are taking the intended path naturally without feeling too controlled by the level design to go a certain way.

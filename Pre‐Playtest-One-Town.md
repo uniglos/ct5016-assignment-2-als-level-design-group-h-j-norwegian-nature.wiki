@@ -8,6 +8,8 @@ After the intial walls were scaled corrently and the size of the level felt roug
 
 When all the basic level objects had been fully created and the final layout of them had been setteled, the next step was making visual improvments to level by adding elements such as terrain and colour to the enviromental aspects to help tie in the level to the theme of "Norwegian Nature".
 
+After making these visual improvements the next task was to implement enemy NPCs, to start enemies were placed across the designated "Combat" zones from the inital node map plane before additinal elements like patrol paths were added to make enemies more dynamic and engaging for players.
+
 <img width="1422" alt="image" src="https://github.com/user-attachments/assets/1ae42a1f-0db8-446d-8d30-34ed1931917d" />
 <img width="1422" alt="image" src="https://github.com/user-attachments/assets/3bafe6e2-536f-4cc4-b493-cac537660ecb" />
 <img width="1422" alt="image" src="https://github.com/user-attachments/assets/f1c1abd7-1ef5-42ab-9b4b-ecad85a04c70" />

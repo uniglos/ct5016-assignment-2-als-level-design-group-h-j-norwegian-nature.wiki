@@ -17,5 +17,11 @@ After Implementing these changes the next stage was to add interacitve elements 
 
 <img width="1422" alt="image" src="https://github.com/user-attachments/assets/f1c1abd7-1ef5-42ab-9b4b-ecad85a04c70" />
 <img width="1422" alt="image" src="https://github.com/user-attachments/assets/877ac8c4-8d11-4354-83ad-09f837d682f8" />
+
+Invisable walls were added in places where the player could break out of bounds.
+
 <img width="1422" alt="image" src="https://github.com/user-attachments/assets/c94f51be-9cc7-4ebc-a174-14518068c9fe" />
 <img width="1424" alt="image" src="https://github.com/user-attachments/assets/9e1d6b93-0db7-4490-8aa4-87334c787850" />
+
+Finally the player start location was added at the docks along side level checkpoints to save the player progress.
+

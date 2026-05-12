@@ -2,6 +2,11 @@ After the creation of the inital planning documentation the inital white boxing 
 
 <img width="1407" alt="image" src="https://github.com/user-attachments/assets/69df226d-b135-45be-b362-e3480d1a6726" />
 
+After the intial walls were scaled corrently and the size of the level felt roughly correct the next stage was to adding more detail to the enviroment such as making houses look properly scalled with the world and that they looked visually like houses, this was done with the use of bsp brushes to shape basic objects into a rough shape that resembled simple versions of level elements like houses, carts and boats.
+
+<img width="1350" alt="image" src="https://github.com/user-attachments/assets/d06badf9-cc39-4a8e-a7d3-0c5d27852f29" />
+
+
 <img width="1422" alt="image" src="https://github.com/user-attachments/assets/1ae42a1f-0db8-446d-8d30-34ed1931917d" />
 <img width="1422" alt="image" src="https://github.com/user-attachments/assets/3bafe6e2-536f-4cc4-b493-cac537660ecb" />
 <img width="1422" alt="image" src="https://github.com/user-attachments/assets/f1c1abd7-1ef5-42ab-9b4b-ecad85a04c70" />

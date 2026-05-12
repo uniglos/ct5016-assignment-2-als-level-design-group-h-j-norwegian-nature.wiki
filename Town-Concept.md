@@ -6,4 +6,6 @@ This node map was created in Power Point using the simple shapes and colours to 
 
 After the creation of the inital node map where the flow of the level and rough placements of key level elements was decided upon a more detailed sketch of the level was created to further block out elements such as the placements of houses to help with the inital white boxing process in the Unreal Engine.
 
+More specific enviroment detials were added to this version of the level drawing such as the players starting point being a doc as well the location of houses, this was done to again aid in the white boxing process in engine.
+
 The level is designed to guide the player naturally to there objective such as obsitcals being angeled to guide the player a specific way when navigating the level and key objectives being within the player's sight line from the momment they spawn.

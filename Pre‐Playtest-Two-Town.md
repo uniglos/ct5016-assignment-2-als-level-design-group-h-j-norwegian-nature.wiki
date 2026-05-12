@@ -14,4 +14,10 @@ Ammo was also added in a few locations around this iteation of the level followi
 
 Finally a simple puzzle was added at the end of the first level where the player has to find a pressure plate to lower the main gate of the level before they can move on to the next level.
 
+This was achived via blueprinting that makes it so when the player steps onto a pressure plate within the level they cause the main castle gate to lower allowing them to profress to the next level.
+
+<img width="1049" height="267" alt="image" src="https://github.com/user-attachments/assets/e187aa25-e428-4c84-b83a-8d7cda45711c" />
+
+<img width="955" height="292" alt="image" src="https://github.com/user-attachments/assets/94ac5dcd-2e5d-4588-b8fc-2ae8f47ea581" />
+
 The Inital plan was to have a secound way of getting to the secound level avalible to the player which would start them in a diffrent location from the main gate however this was not something that could be achived within the limited time avalible.

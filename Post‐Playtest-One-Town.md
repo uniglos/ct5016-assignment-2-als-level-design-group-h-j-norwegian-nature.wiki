@@ -34,3 +34,4 @@ When asked if players found them selves clipping through geometry at any point i
 
 <img width="904" alt="image" src="https://github.com/user-attachments/assets/da43668c-731c-4aa6-b8f2-4c6f3ba09aa4" />
 
+Finally players were asked how long it took them roughly to finish both levels together with players saying they could get through the first level quickly. this was primarly because there was a lack of objects to provents players from finding gaps in the buildings to break the sequencing of the level and skip ahead, this will have to be adressed going forward in the next iteration of the level.

@@ -1,4 +1,4 @@
-<img width="1115" height="739" alt="image" src="https://github.com/user-attachments/assets/fca86c2e-50ad-44c5-a6f2-89fa943495a9" />
+<img width="1115" alt="image" src="https://github.com/user-attachments/assets/fca86c2e-50ad-44c5-a6f2-89fa943495a9" />
 
 This node map was created in Power Point using the simple shapes and colours to block out key elements of the level such as Enemy combat encounters and puzzle locations. This node map allowed for simple exploration of how the level should flow for the player before commiting to a final design to go into more detail with.
 

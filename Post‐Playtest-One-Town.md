@@ -21,6 +21,16 @@ Players primary critic for the level was the lack of avalible ammo for the prima
 When participants were asked if they encountered bugs during the playtest the majority said they did not however a few said that they found that the breakable roof section of the first level would sometimes cause them to either get stuck or be pushed out of bounds, this will have to be adressed in a future iteration of the level.
 
 <img width="915" alt="image" src="https://github.com/user-attachments/assets/eb62c777-e1d6-402c-8bcd-54b4fcdc9133" />
+
+Players seemed to think that paths were clear and easy to understand with no confustion getting to each objective in the first level.
+
 <img width="899" alt="image" src="https://github.com/user-attachments/assets/a9931e94-a12b-4ceb-8eb0-d80f0b03c7ef" />
+
+Players said they didn't have any performance issues when playthrough the first level.
+
 <img width="905" alt="image" src="https://github.com/user-attachments/assets/0d50de96-f6f8-4b05-bbbb-2a6d0568f3a5" />
+
+When asked if players found them selves clipping through geometry at any point in the level they once again brought up the issue with the colapsing roof that could sometimes cause players to phase through the walls and floors.
+
 <img width="904" alt="image" src="https://github.com/user-attachments/assets/da43668c-731c-4aa6-b8f2-4c6f3ba09aa4" />
+

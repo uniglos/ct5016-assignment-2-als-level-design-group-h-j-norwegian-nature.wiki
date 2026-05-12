@@ -6,6 +6,7 @@ After the intial walls were scaled corrently and the size of the level felt roug
 
 <img width="1350" alt="image" src="https://github.com/user-attachments/assets/d06badf9-cc39-4a8e-a7d3-0c5d27852f29" />
 
+When all the basic level objects had been fully created and the final layout of them had been setteled, the next step was making visual improvments to level by adding elements such as terrain and colour to the enviromental aspects to help tie in the level to the theme of "Norwegian Nature".
 
 <img width="1422" alt="image" src="https://github.com/user-attachments/assets/1ae42a1f-0db8-446d-8d30-34ed1931917d" />
 <img width="1422" alt="image" src="https://github.com/user-attachments/assets/3bafe6e2-536f-4cc4-b493-cac537660ecb" />

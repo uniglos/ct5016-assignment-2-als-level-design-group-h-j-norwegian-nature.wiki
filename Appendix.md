@@ -15,4 +15,10 @@ Rocksteady Studios, WB Games (2009) Batman Arkham Asylum, Steam. Available at: h
 
 Eidos-Montréal, Crystal Dynamics (2018) Shadow of the Tomb Raider, Steam. Available at https://store.steampowered.com/app/750920/Shadow_of_the_Tomb_Raider_Definitive_Edition/ (Accessed: 12 May 2026)
 
+www.youtube.com. (n.d.). How To Make & Trigger A Simple Cutscene | Unreal Engine 5 Tutorial. [online] Available at: https://www.youtube.com/watch?v=AXGcKi66ENc.
+
+‌www.youtube.com. (n.d.). How to Make a Puzzle: Collect Items to Open Gate in Unreal Engine 5. [online] Available at: https://www.youtube.com/watch?v=Im4lJRNCVZA.
+
+‌
+
 ‌

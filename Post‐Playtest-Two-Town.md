@@ -2,13 +2,19 @@ Feedback review for the secound playtest focusing on the first level.
 
 <img width="906" alt="image" src="https://github.com/user-attachments/assets/f3710ec2-57de-4c22-a65f-68d1c08389a8" />
 
-Compaired to the first playtest the overall rating from participents for navigating the level dropped slightly from 4.3 to 3.9 out of a total of 5, this is presumably because players could no longer skip sections of the level by going in between gaps in the levels enviroment. To help improve players ability to navigate the level more guidance like leading lines will be added to direct players.
+Compaired to the first playtest the overall rating from participants for navigating the level dropped slightly from 4.3 to 3.9 out of a total of 5, this is presumably because players could no longer skip sections of the level by going in between gaps in the levels enviroment. To help improve players ability to navigate the level more guidance like leading lines will be added to direct players.
 
 <img width="917" alt="image" src="https://github.com/user-attachments/assets/ee05907a-cf56-4363-aeb9-2b9d2be32f11" />
 
 for both levels a majority of players said they either couldn't find ammo across the levels or they could only find it during the first level, balancing of the ammo will be adressed and options for fixing this will be implemented for the next version of the level.
 
 <img width="912" alt="image" src="https://github.com/user-attachments/assets/81c24779-6c4e-4e3d-aae9-084147e7d315" />
+
+Participants for the most part said that they found the puzzle in the first level either "Neutral" or "somewhat easy" this fits with the intention of the puzzle being a simple puzzle as a way to break up the constant combat between each level so this dosen't need to much adjustment going forward.
+
 <img width="909" alt="image" src="https://github.com/user-attachments/assets/3774dbea-0b1b-4c96-bdf2-72f86ac51c33" />
+
+Players said overwhemigly that the amount of guards in level 1 was perfect and needed no change.
+
 <img width="914" alt="image" src="https://github.com/user-attachments/assets/d94da531-8411-48de-9ce2-f6a5196ee44b" />
 <img width="915" alt="image" src="https://github.com/user-attachments/assets/d027f336-5952-4de2-ac60-f94556732bd1" />

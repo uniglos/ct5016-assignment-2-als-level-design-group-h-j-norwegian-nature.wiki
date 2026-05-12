@@ -4,7 +4,7 @@
 # Planning
 * [In game examples, Space Marine 2 and Bannerlord.](https://github.com/uniglos/ct5016-assignment-2-als-level-design-group-h-j-norwegian-nature/wiki/In-game-examples,-Space-Marine-2-and-Bannerlord)
 
-* [In game examples, Batman Arkham Asylum and Shadow of the Tomb Raider.](https://github.com/uniglos/ct5016-assignment-2-als-level-design-group-h-j-norwegian-nature/wiki/Real-world-examples,-Batman-Arkham-Asylum-and-Shadow-of-the-Tomb-Raider)
+* [In game examples, Batman Arkham Asylum and Shadow of the Tomb Raider.](https://github.com/uniglos/ct5016-assignment-2-als-level-design-group-h-j-norwegian-nature/wiki/In-game-examples,-Batman-Arkham-Asylum-and-Shadow-of-the-Tomb-Raider)
 
 
 * [Castle Concept](https://github.com/uniglos/ct5016-assignment-2-als-level-design-group-h-j-norwegian-nature/wiki/Castle-Concept)

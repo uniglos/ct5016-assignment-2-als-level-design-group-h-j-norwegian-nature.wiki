@@ -12,6 +12,9 @@ After making these visual improvements the next task was to implement enemy NPCs
 
 <img width="1422" alt="image" src="https://github.com/user-attachments/assets/1ae42a1f-0db8-446d-8d30-34ed1931917d" />
 <img width="1422" alt="image" src="https://github.com/user-attachments/assets/3bafe6e2-536f-4cc4-b493-cac537660ecb" />
+
+After Implementing these changes the next stage was to add interacitve elements to the level such as the tall grass patches that when the player crouches within will conceal the players presence.
+
 <img width="1422" alt="image" src="https://github.com/user-attachments/assets/f1c1abd7-1ef5-42ab-9b4b-ecad85a04c70" />
 <img width="1422" alt="image" src="https://github.com/user-attachments/assets/877ac8c4-8d11-4354-83ad-09f837d682f8" />
 <img width="1422" alt="image" src="https://github.com/user-attachments/assets/c94f51be-9cc7-4ebc-a174-14518068c9fe" />

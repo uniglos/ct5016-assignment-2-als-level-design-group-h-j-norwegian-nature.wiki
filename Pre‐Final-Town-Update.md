@@ -23,3 +23,7 @@ To add the rain effects a simiple partical effect was created. When designing th
 
 <img width="1540" alt="image" src="https://github.com/user-attachments/assets/88cec3a6-ed9d-40e1-bdcb-76589e395cbe" />
 
+After implementing rain effect the next element of the game to be added was the opening cutscene that helps to "set the stage" for the player by providing the player with an overview of the level ahead and the final objective location.
+
+To implement the cutscene a 
+

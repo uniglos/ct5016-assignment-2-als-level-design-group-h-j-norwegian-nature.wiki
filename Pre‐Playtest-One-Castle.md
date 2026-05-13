@@ -11,4 +11,7 @@ Some of the internal rooms underwent significant changes when being made in engi
 
 <img src="https://github.com/user-attachments/assets/00010c57-a7af-4582-8840-718a8f9050ec" width="1000">
 <img src="https://github.com/user-attachments/assets/337ec79f-3c00-483c-a115-cdb49a05a29f" width="1000">
+
+The player has to cross into the tower from the main building multiple times to progress upstairs and towards the final goal pushing them to explore instead of finding the most direct and optimal route.
+
 <img src="https://github.com/user-attachments/assets/42b3aafc-af1d-4225-9af4-15e480b5927a" width="1000">

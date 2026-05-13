@@ -29,6 +29,8 @@ To implement the cutscene a CineCamera Object was created and then a level seque
 
 Then the cutscene was blueprinted to play when the level was started.
 
+<img width="1430" alt="image" src="https://github.com/user-attachments/assets/7b7b96e3-925b-4981-b051-2f16f483ee12" />
+
 <img width="1069" alt="image" src="https://github.com/user-attachments/assets/767b1710-3909-4409-bd43-94ba1a0f575d" />
 
 Once the cutscene was implemented into the level ambent audio for the level was added in the form of rain sounds, to do this audio was first sourced Royalty free rain audio and added into the project and created, from there simeple blueprinting was done to trigger the audio to play when the level starts which was then tied into the code that starts the cutscene one the start of the level.

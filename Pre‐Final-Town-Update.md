@@ -37,4 +37,7 @@ Once the cutscene was implemented into the level ambent audio for the level was 
 
 <img width="1069" alt="image" src="https://github.com/user-attachments/assets/224104c3-6475-416b-9198-e8da642be18c" />
 
+The next task was to add Voice Lines to the game, to do this Dialogue was recorded and added into the game then a reusable Dialogue trigger box was created that would activate one time when the player overlapped with it.
+
+<img width="964" alt="image" src="https://github.com/user-attachments/assets/a1d2d6f4-b2ef-4152-b5e5-e60bda608deb" />
 

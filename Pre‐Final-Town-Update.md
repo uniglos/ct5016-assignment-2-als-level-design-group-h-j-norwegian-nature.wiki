@@ -14,3 +14,5 @@ Unlit & Lit Images
 
 <img width="1422" alt="image" src="https://github.com/user-attachments/assets/7d2e68de-af78-4f9a-8512-1d2ce3514d3e" />
 <img width="1422" alt="image" src="https://github.com/user-attachments/assets/51e090cd-1644-44ef-82ce-5339cd90e6bb" />
+
+The new enviromental lighting helps tie the overall level together and sets the tone of the level for the player.

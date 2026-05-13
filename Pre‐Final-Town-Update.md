@@ -16,3 +16,10 @@ Unlit & Lit Images
 <img width="1422" alt="image" src="https://github.com/user-attachments/assets/51e090cd-1644-44ef-82ce-5339cd90e6bb" />
 
 The new enviromental lighting helps tie the overall level together and sets the tone of the level for the player.
+
+After making the lighting adjustments rain effects were added to futher tie the games setting together and to add aditinal immersion to the player experiance.
+
+To add the rain effects a simiple partical effect was created. When designing the rain element care was taken to make sure that the players ability to see wasen't hindered greatly as this could bring down overall enjoyment of the level if it made the game difficult to play.
+
+<img width="1540" alt="image" src="https://github.com/user-attachments/assets/88cec3a6-ed9d-40e1-bdcb-76589e395cbe" />
+

@@ -25,5 +25,8 @@ To add the rain effects a simiple partical effect was created. When designing th
 
 After implementing rain effect the next element of the game to be added was the opening cutscene that helps to "set the stage" for the player by providing the player with an overview of the level ahead and the final objective location.
 
-To implement the cutscene a 
+To implement the cutscene a CineCamera Object was created and then a level sequence was created where camera movement were plotted out using keyframes to create a simple pan across the level.
 
+Then the cutscene was blueprinted to play when the level was started.
+
+<img width="1069" alt="image" src="https://github.com/user-attachments/assets/767b1710-3909-4409-bd43-94ba1a0f575d" />

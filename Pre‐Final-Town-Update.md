@@ -1,3 +1,8 @@
+The primary adjustments made to the level based on the feedback was only a few minor gameplay adjustments such as fixing the roof clipping bug and adjusting elements like the ammount of avalible ammo. additnally audio will be added to both help immerse the player into the world of the game and guide them through it.
+
+Firstly the lighting of the level was adjusted to make the setting of the level be at night, this is something that was planned at the start of work on the project but was saved until near the end as the final level geometry had not been settled on until this stage of development of the project.
+
+Unlit & Lit Images
 <img width="1421" alt="image" src="https://github.com/user-attachments/assets/a56580ab-6f3f-4b3c-bbe1-a98988337cbb" />
 <img width="1421" alt="image" src="https://github.com/user-attachments/assets/0d33b1ff-1851-43b1-90cf-1e29fe9489ac" />
 

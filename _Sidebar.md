@@ -28,7 +28,7 @@
 
 * [Pre-Playtest Two Town](https://github.com/uniglos/ct5016-assignment-2-als-level-design-group-h-j-norwegian-nature/wiki/Pre‐Playtest-Two-Town)
 
-* [Post-Playtest Two Castle](https://github.com/uniglos/ct5016-assignment-2-als-level-design-group-h-j-norwegian-nature/wiki/Pre‐Playtest-Two-Town)
+* [Post-Playtest Two Castle](https://github.com/uniglos/ct5016-assignment-2-als-level-design-group-h-j-norwegian-nature/wiki/Post‐Playtest-Two-Castle)
 
 * [Post-Playtest Two Town](https://github.com/uniglos/ct5016-assignment-2-als-level-design-group-h-j-norwegian-nature/wiki/Post‐Playtest-Two-Town)
 

@@ -1,4 +1,5 @@
-# Berserkir
+# <img src="https://github.com/user-attachments/assets/1f3dc48b-b89f-4a96-a61f-daf6fd0928e0" width="1000">
+
 * **[Home](https://github.com/uniglos/ct5016-assignment-2-als-level-design-group-h-j-norwegian-nature/wiki)**
 
 # Planning

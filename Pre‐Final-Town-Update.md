@@ -31,7 +31,7 @@ Then the cutscene was blueprinted to play when the level was started.
 
 <img width="1069" alt="image" src="https://github.com/user-attachments/assets/767b1710-3909-4409-bd43-94ba1a0f575d" />
 
-Once the cutscene was implemented into the level ambent audio for the level was added in the form of rain sounds, to do this audio was first sourced Royalty free rain audio and added into the project and created, from there simeple blueprinting was done to trigger the audio to play when the level starts.
+Once the cutscene was implemented into the level ambent audio for the level was added in the form of rain sounds, to do this audio was first sourced Royalty free rain audio and added into the project and created, from there simeple blueprinting was done to trigger the audio to play when the level starts which was then tied into the code that starts the cutscene one the start of the level.
 
 <img width="678" alt="image" src="https://github.com/user-attachments/assets/77a0b7dd-2f27-4a08-8655-e3f0fd9fb2fb" />
 

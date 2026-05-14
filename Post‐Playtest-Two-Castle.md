@@ -14,3 +14,4 @@ Half the people found enough ammo however the other half struggled. To fix this 
 
 <img width="724" height="274" alt="Screenshot 2026-05-14 133825" src="https://github.com/user-attachments/assets/ff2515cd-dab2-49e9-a11e-bf4443c65edc" />
 
+Again pretty equal across the board so a few more guards will be added along less populated routes to balance player perception more.

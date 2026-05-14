@@ -15,3 +15,6 @@ Part of the aggressive route because the front gates are well guarded.
 
 3. Over the wall
 Part of the stealth route because you have to sneak past the castle walls taking around the back of the castle in prime position to perform some silent takedowns.
+
+Next the node map was taken into UE5 and used as a base for the whitebox to get fitted onto
+<img src="https://github.com/user-attachments/assets/de8b7ceb-2c34-42f8-a305-9610b2d9e27c" width="500">

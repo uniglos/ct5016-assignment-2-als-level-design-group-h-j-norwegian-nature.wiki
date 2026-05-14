@@ -15,5 +15,7 @@ More obvious lighting was also added to the right side path along with a collaps
 
 During playtest two a play tester said the game could use a more definitive end. To adhere to this an ending cinematic plays when the player enters the top of the tower while a voice line plays and the bell rings, then when the cinematic ends the game closes.
 
+There was also some confusion around the key so a new model was added so it was clearer what it was
+<img src="https://github.com/user-attachments/assets/1d5a5682-b8ee-4884-8e35-11cc930a8bd4" width="1000">
 
 Mention Merge

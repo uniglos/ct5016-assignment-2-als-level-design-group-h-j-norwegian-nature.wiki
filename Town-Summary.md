@@ -1,4 +1,4 @@
-Overall the town level was largely succesful in doing its goals of being a stealth focused introduction level that allowed players to immerse themselves in the world and narative of the project.
+The town level was largely succesful in doing its goals of being a stealth focused introduction level that allowed players to immerse themselves in the world and narative of the project.
 
 Elements like the levels design and aesthetic were done to a highstandard which hugely improved the quality of the level. The buildings and other enviromental assets are well made and fit the settings of the game well without feeling anachronistic relative to the rest of the project and the lighting and rain elements helped massivly in adding a final layer of polish that tied it all together.
 

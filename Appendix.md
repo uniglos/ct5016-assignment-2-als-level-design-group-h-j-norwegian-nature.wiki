@@ -23,6 +23,8 @@ www.youtube.com. (n.d.). How To Make & Trigger A Simple Cutscene | Unreal Engine
 
 ACDev (2023). Reusable Audio Triggers in Unreal 5. [online] YouTube. Available at: https://www.youtube.com/watch?v=Fl6yvelNMf8.
 
+‌Ghidrai, G. (2019). Motte and baileys, a decisive factor in the Norman conquest of Britain. [online] Castlesworld.com. Available at: https://www.castlesworld.com/tools/motte-and-bailey-castles.php.
+
 ‌
 
 ‌

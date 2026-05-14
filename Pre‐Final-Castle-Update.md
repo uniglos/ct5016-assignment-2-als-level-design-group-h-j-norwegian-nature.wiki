@@ -6,7 +6,7 @@ After the second playtest the full lighting pass was started. Firstly the sky wa
 
 <img src="https://github.com/user-attachments/assets/5edba918-fa2a-4e3c-aad4-4dcf5739f263" width=1000/>
 
-More obvious lighting was also added to the right side path along with a collapsed tree that guides perceptive players around the side.
+More obvious lighting was also added to the right side path along with a collapsed tree that guides perceptive players around the side. and two voice lines were implemented, one when the player walks up the stairs to the castle and another when they enter the castle both reaffirming their objective to them.
 
 <img src="https://github.com/user-attachments/assets/4940cbbc-5895-4eed-8302-1b22671c3731" width=1000/>
 <img src="https://github.com/user-attachments/assets/e1782a74-8883-4772-ae7e-2727f35220b4" width=1000/>
@@ -17,5 +17,14 @@ During playtest two a play tester said the game could use a more definitive end.
 
 There was also some confusion around the key so a new model was added so it was clearer what it was
 <img src="https://github.com/user-attachments/assets/1d5a5682-b8ee-4884-8e35-11cc930a8bd4" width="1000">
+<img src="https://github.com/user-attachments/assets/78ebeeba-3fe3-4e84-ab19-21667164c1ab" width="1000">
 
-Mention Merge
+
+A side objective was also added close to the end to destroy the catapults on the castle battlements, this helps tie the story in with the gameplay more so the invading force has an easier time besieging the castle. This was done with a really simple blueprint that just turns on a particle effect when the player gets close and plays a voice line.
+
+
+When all the bsp brushes the level needed were implemented the levels were merged to create a seamless experience for the player and so that the player could easily keep their inventory across levels. 
+
+Finally the well entrance was implemented using a torch to highlight the cave entrance for keen eyed players
+
+<img src="https://github.com/user-attachments/assets/9de9022e-76db-4527-90d4-e8eb1bb4e437" width="1000">

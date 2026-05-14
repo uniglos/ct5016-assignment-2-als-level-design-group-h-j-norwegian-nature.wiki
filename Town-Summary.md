@@ -8,8 +8,6 @@ The Puzzle of the gate at the end of the level served well to break up the enemy
 
 If this level were to be done again from the ground up more emphasis should be placed on make slightly more interesting and dynamic enemy placements and patrol paths to heighten the tension for the player when stealthing around the level however this is only a minor change the impact on the final level is minor.
 
-Elements like the bow could have been done better with time to solve programming issues, the current version is simply the default pistol with the bow model replacing it. Having an actually programmed bow would both make for more interesting gameplay and help with player immersion in the game
-
 Additnally elements like the bow could have been done better with time to solve programming issues, the current version is simply the defult pistol with the bow model replacing it. Having an actually programmed bow would both make for more interesting gameplay and help with player immersion in the game.
 
 With more time voicing acting beyond the main player character for the enemy NPCs would have helped make them feel more appart of the levels world and added an extra layer of polish the project as a whole.

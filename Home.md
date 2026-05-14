@@ -12,7 +12,6 @@
 
 * [Town Concept](https://github.com/uniglos/ct5016-assignment-2-als-level-design-group-h-j-norwegian-nature/wiki/Town-Concept)
 
-* [Narrative](https://github.com/uniglos/ct5016-assignment-2-als-level-design-group-h-j-norwegian-nature/wiki/Narrative)
 
 # Playtest 1
 * [Pre-Playtest One Castle](https://github.com/uniglos/ct5016-assignment-2-als-level-design-group-h-j-norwegian-nature/wiki/Pre‐Playtest-One-Castle)

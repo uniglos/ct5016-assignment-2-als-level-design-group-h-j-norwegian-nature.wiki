@@ -25,6 +25,8 @@ A side objective was also added close to the end to destroy the catapults on the
 
 When all the bsp brushes the level needed were implemented the levels were merged to create a seamless experience for the player and so that the player could easily keep their inventory across levels. 
 
-Finally the well entrance was implemented using a torch to highlight the cave entrance for keen eyed players
+Finally the well entrance was added and a teleport was implemented using a torch to highlight the cave entrance for keen eyed players
 
 <img src="https://github.com/user-attachments/assets/9de9022e-76db-4527-90d4-e8eb1bb4e437" width="1000">
+<img src="https://github.com/user-attachments/assets/f1f3d0d1-ec8a-4169-8492-19d2b3897db4" width="1000">
+

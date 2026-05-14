@@ -43,3 +43,5 @@ The next task was to add Voice Lines to the game, to do this Dialogue was record
 
 <img width="964" alt="image" src="https://github.com/user-attachments/assets/a1d2d6f4-b2ef-4152-b5e5-e60bda608deb" />
 
+Finally the breakable roof finally became a bespoke asset that works much better that the original version. The new version causes no clipping issues when the player jumps through it fixing the issue reported in the playtest.
+

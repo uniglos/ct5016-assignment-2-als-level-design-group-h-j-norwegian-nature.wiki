@@ -3,6 +3,7 @@ During the playtest the town and castle were in the same level to create a seaml
 A lot of things were added in preparation for the next playtest including a key puzzle, windows, carpets, and alternate entrance and destructible stairs.
 
 <img src="https://github.com/user-attachments/assets/16e3ead0-7958-472e-9915-0460446dbea7" width="1000">
+<img src="https://github.com/user-attachments/assets/265a0339-434f-4fca-9afa-5217565ca369" width="1000">
 
 The key puzzle starts with the newly added structure outside the castle walls. The player can gather the key at the top of the building by pressing 'E' then they can take it to the front gate to unlock it leading them down the aggressive path, they can also gather a bow from here if they haven't already picked on up.
 

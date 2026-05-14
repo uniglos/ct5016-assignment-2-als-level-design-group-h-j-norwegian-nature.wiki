@@ -1,1 +1,5 @@
-.
+In summary the castle half of the level achieved its goal of allowing players to progress through it in whatever way suited their playstyle. the large spire viewable from the start of the first level that silhouetted itself against the nights sky added a clear goal to the player and the night ambiance mixed with the fire and rain visuals really helped lean into the feeling of a castle under siege. The seamless transition between the town and the castle really help to build a sense of immersion for the player and the voice lines redirect a player that might have been diverted away from the end path.
+
+Give more time a better bow could've been implemented so the player could arc shots over the walls and make the combat more interesting by having to lead shots more. along with this it would've been nice to implement a melee system to fit the medieval theme but unfortunately that was a technical limitation of the project. The guards were also limited to the rife as changing the model to the bow made them really inaccurate to the point combat was trivial. The final change that would've been a good addition is custom guard voice lines that fit the theme better.
+
+Altogether the level fits with the Norwegian nature theme assigned to the project at the start of development with the motte and bailey in the forest and a Viking army waiting on its doorstep.

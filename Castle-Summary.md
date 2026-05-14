@@ -2,4 +2,6 @@ In summary the castle half of the level achieved its goal of allowing players to
 
 Give more time a better bow could've been implemented so the player could arc shots over the walls and make the combat more interesting by having to lead shots more. along with this it would've been nice to implement a melee system to fit the medieval theme but unfortunately that was a technical limitation of the project. The guards were also limited to the rife as changing the model to the bow made them really inaccurate to the point combat was trivial. The final change that would've been a good addition is custom guard voice lines that fit the theme better.
 
+The three routes successfully had their own gimmicks to start them with the left being a hard to find cave, the middle being a key and door puzzle and the right being a push able box giving the player enough height to mantle onto the wall. Then when the routes converge the last area can be done in either stealth or aggressive playstyle as to not railroad the experience too much.
+
 Altogether the level fits with the Norwegian nature theme assigned to the project at the start of development with the motte and bailey in the forest and a Viking army waiting on its doorstep.
